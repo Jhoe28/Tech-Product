@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TechProduct — Landing</title>
+    <meta name="description" content="Product landing page — hero, features, showcase, pricing, testimonials." />
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="logo">Tech<span>Product</span></div>
+                <div class="tag">Make tech simple</div>
+            </div>
+
+
+            <nav class="main-nav" aria-label="Primary">
+                <a href="#features">Features</a>
+                <a href="#showcase">Showcase</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn" aria-label="Search">🔍</button>
+                <a class="btn primary" href="#pricing">Buy now</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+
+
+        <!-- mobile nav (cloned) -->
+        <div id="mobileNav" class="mobile-nav" hidden>
+            <a href="#features">Features</a>
+            <a href="#showcase">Showcase</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <main>
+    <!-- HERO -->
+        <section class="hero container" id="home">
+            <div class="hero-left">
+                <div class="eyebrow">New — 2025</div>
+                <h1 class="title">Ship faster. Build smarter. Scale easier.</h1>
+                <p class="lead">Meet <strong>TechProduct</strong> — a powerful toolkit that accelerates development and simplifies operations for teams of any size.</p>
+                <div class="hero-ctas">
+                    <a class="btn primary large" href="#pricing">Get Started</a>
+                    <a class="btn ghost" href="#showcase">See demo</a>
+                </div>
+
+
+                <ul class="hero-stats">
+                    <li><strong>125k+</strong><span>Users</span></li>
+                    <li><strong>99.9%</strong><span>Uptime</span></li>
+                    <li><strong>4.8/5</strong><span>Avg rating</span></li>
+                </ul>
+            </div>
+
+
+            <aside class="hero-right">
+                <!-- product visual placeholder -->
+                <img src="bg.jpg" alt="Product mockup" class="hero-image">
+            </aside>
+        </section>
+
+    <!-- FEATURES -->
+        <section id="features" class="features container">
+            <div class="section-head">
+                <h2>Powerful features that scale</h2>
+                <p class="muted">Everything you need to ship production-ready applications.</p>
+            </div>
+
+
+            <div class="features-grid">
+                <article class="feature">
+                    <div class="icon">⚡</div>
+                    <h3>Blazing Performance</h3>
+                    <p class="muted">Optimized runtimes and minimal latency for real-time workloads.</p>
+                </article>
+
+
+                <article class="feature">
+                    <div class="icon">🔒</div>
+                    <h3>Enterprise Security</h3>
+                    <p class="muted">Encrypted by default, audit logs, and compliance-ready controls.</p>
+                </article>
+
+
+                <article class="feature">
+                    <div class="icon">🤝</div>
+                    <h3>Collaboration</h3>
+                    <p class="muted">Shared workspaces, commenting, and role-based permissions.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="icon">⚙️</div>
+                    <h3>Developer Friendly</h3>
+                    <p class="muted">CLI, SDKs, and integrations to fit your stack.</p>
+                </article>
+
+
+                <article class="feature">
+                    <div class="icon">📈</div>
+                    <h3>Observability</h3>
+                    <p class="muted">Built-in metrics, tracing, and logs for faster debugging.</p>
+                </article>
+
+
+                <article class="feature">
+                    <div class="icon">💡</div>
+                    <h3>Extensible</h3>
+                    <p class="muted">Plugin architecture so you can extend behavior when needed.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- SHOWCASE (alternating rows) -->
+        <section id="showcase" class="showcase container">
+            <div class="show-row">
+                <div class="show-text">
+                    <h3>Integrated Workflows</h3>
+                    <p class="muted">Automate deploys and rollbacks with a single configuration file.</p>
+                    <a href="#" class="btn ghost">Learn more</a>
+                </div>
+                <div class="show-media show">
+                    <img src="product.jpg"  alt="Showcase 1">
+                </div>
+            </div>
+
+
+            <div class="show-row">
+                <div class="show-media item1">
+                    <img src="product1.jpg" alt="Showcase 2">
+                </div>
+                <div class="show-text item2">
+                    <h3>Realtime Insights</h3>
+                    <p class="muted">Dashboards that explain what matters and when it happens.</p>
+                    <a href="#" class="btn ghost">View screenshots</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section id="testimonials" class="testimonials container">
+            <div class="section-head">
+                <h2>Trusted by teams worldwide</h2>
+                <p class="muted">Hear from customers who shipped faster with TechProduct.</p>
+            </div>
+
+
+            <div class="test-grid">
+                <blockquote class="test card">
+                    <p>"TechProduct reduced our deploy time from hours to minutes — game changer."</p>
+                    <div class="meta"><img src="client.jpg" alt="avatar" class="avatar"><strong>Rita N.</strong><span class="muted"> — CTO, Solvio</span></div>
+                </blockquote>
+
+
+                <blockquote class="test card">
+                    <p>"The observability tools helped us quickly find and fix a production bug."</p>
+                    <div class="meta"><img src="client.jpg" alt="avatar" class="avatar"><strong>Ola K.</strong><span class="muted"> — DevOps Engineer</span></div>
+                </blockquote>
+
+
+                <blockquote class="test card">
+                    <p>"Excellent docs and SDKs — our team onboarded in a day."</p>
+                    <div class="meta"><img src="client.jpg" alt="avatar" class="avatar"><strong>Sam T.</strong><span class="muted"> — Engineering Lead</span></div>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section id="pricing" class="pricing container">
+            <div class="section-head">
+                <h2>Pricing</h2>
+                <p class="muted">Simple plans — scale with your team.</p>
+            </div>
+
+
+            <div class="pricing-grid">
+                <article class="price-card">
+                    <div class="tag">Starter</div>
+                    <h3>$9</h3>
+                    <p class="muted">per user / month</p>
+                    <ul>
+                        <li>Core features</li>
+                        <li>Email support</li>
+                        <li>Basic analytics</li>
+                    </ul>
+                    <a class="btn" href="#">Choose</a>
+                </article>
+                <article class="price-card popular">
+                    <div class="tag">Most popular</div>
+                    <h3>$29</h3>
+                    <p class="muted">per user / month</p>
+                    <ul>
+                        <li>Everything in Starter</li>
+                        <li>Advanced features</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <a class="btn primary" href="#">Choose</a>
+                </article>
+
+
+                <article class="price-card">
+                    <div class="tag">Enterprise</div>
+                    <h3>Contact us</h3>
+                    <p class="muted">Custom pricing for large teams</p>
+                    <ul>
+                        <li>Custom SLAs</li>
+                        <li>Dedicated support</li>
+                        <li>Onboarding help</li>
+                    </ul>
+                    <a class="btn" href="#contact">Contact</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section class="cta-banner container">
+            <div class="cta-inner">
+                <div>
+                    <h3>Ready to get started?</h3>
+                    <p class="muted">Try TechProduct free for 14 days — no credit card required.</p>
+                </div>
+                <div>
+                    <a class="btn primary large" href="#pricing">Start free trial</a>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="col about">
+                <div class="logo small">Tech<span>Product</span></div>
+                <p class="muted">We make developer workflows simpler. Built with ❤️ for dev teams.</p>
+            </div>
+
+
+            <div class="col links">
+                <h4>Product</h4>
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#showcase">Demo</a>
+            </div>
+
+
+            <div class="col support">
+                <h4>Support</h4>
+                <a href="#">Docs</a>
+                <a href="#">Community</a>
+                <a href="#">Status</a>
+            </div>
+
+
+            <div class="col newsletter-col">
+                <h4>Stay in touch</h4>
+                <form id="footer-sub">
+                    <input type="email" placeholder="Your email" aria-label="Your email">
+                    <button type="submit" class="btn">Subscribe</button>
+                </form>
+                <div class="social muted">
+                    <a href="#">Twitter</a> • <a href="#">GitHub</a> • <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="container copyright">
+            <small class="muted">© 2025 TechProduct. All rights reserved.</small>
+        </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
